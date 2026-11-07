@@ -19,4 +19,4 @@ I am an aspiring **IT Professional (Fachinformatiker für Anwendungsentwicklung 
 
 ## 📫 How to reach me
 * I am currently open to apprenticeship opportunities (Ausbildung) in the IT sector.
-* Let's connect on [LinkedIn](https://www.linkedin.com/in/denys-yashyn-528371406/).
+* Let's connect on [LinkedIn](https://www.linkedin.com/in/denys-yashyn).
